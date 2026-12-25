@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Department Information Service - A DevOps engineering portfolio demonstrating Linux administration, Python, Flask, Docker, CI/CD automation, monitoring and recovery.">
+    <meta name="description" content="Department Information Service - DevOps and System Administration project demonstrating Linux, Flask, Docker, CI/CD, monitoring, release management and recovery.">
 
-    <meta name="author" content="DevOps Engineering Portfolio">
+    <meta name="author" content="DevOps Engineering Team">
 
     <title>Department Information Service | DevOps Engineering</title>
 
@@ -29,39 +29,40 @@
             <a href="#architecture">Architecture</a>
             <a href="#technology">Technology</a>
             <a href="#pipeline">CI/CD</a>
+            <a href="#operations">Operations</a>
             <a href="#evidence">Evidence</a>
         </nav>
 
         <a class="nav-button"
            href="https://github.com/keitakeitala75-arch/devops-system-service"
-           target="_blank">
+           target="_blank" rel="noopener noreferrer">
             GitHub Repository ↗
         </a>
     </header>
 
-
-    <!-- HERO SECTION -->
     <main>
 
+        <!-- HERO -->
         <section class="hero" id="home">
 
             <div class="hero-content">
 
                 <div class="status-label">
                     <span class="status-dot"></span>
-                    DEVOPS ENGINEERING PROJECT
+                    DEVOPS & SYSTEM ADMINISTRATION PROJECT
                 </div>
 
                 <h1>
                     Engineering Reliable
-                    <span>System Services.</span>
+                    <span>Department Services.</span>
                 </h1>
 
                 <p class="hero-description">
-                    A practical DevOps engineering project focused on
-                    Linux system administration, application development,
-                    containerization, CI/CD automation, monitoring
-                    and service recovery.
+                    A practical DevOps and system administration project
+                    demonstrating the complete service-delivery lifecycle:
+                    Linux administration, Python application development,
+                    Docker containerization, CI/CD automation, monitoring,
+                    release management and service recovery.
                 </p>
 
                 <div class="hero-actions">
@@ -71,7 +72,7 @@
                     </a>
 
                     <a href="https://github.com/keitakeitala75-arch/devops-system-service"
-                       target="_blank"
+                       target="_blank" rel="noopener noreferrer"
                        class="button-secondary">
                         View Source Code ↗
                     </a>
@@ -80,18 +81,18 @@
 
                 <div class="hero-metadata">
                     <div>
-                        <span class="metadata-label">PROJECT</span>
+                        <span class="metadata-label">APPLICATION</span>
                         <strong>Department Information Service</strong>
                     </div>
 
                     <div>
-                        <span class="metadata-label">DOMAIN</span>
-                        <strong>DevOps & Linux Administration</strong>
+                        <span class="metadata-label">ENVIRONMENT</span>
+                        <strong>Ubuntu Linux / Docker</strong>
                     </div>
 
                     <div>
-                        <span class="metadata-label">PLATFORM</span>
-                        <strong>GitHub / Docker</strong>
+                        <span class="metadata-label">DELIVERY</span>
+                        <strong>GitHub Actions CI/CD</strong>
                     </div>
                 </div>
 
@@ -110,18 +111,17 @@
                     </div>
 
                     <div class="terminal-content">
-                        <p><span class="terminal-green">root@devops</span>:~# systemctl status service</p>
-                        <p class="terminal-muted">● department-service.service</p>
-                        <p class="terminal-green">Active: active (running)</p>
+                        <p><span class="terminal-green">user@ubuntu</span>:~# docker ps</p>
+                        <p class="terminal-muted">devops-container</p>
+                        <p class="terminal-green">Container deployment</p>
                         <br>
-                        <p><span class="terminal-green">root@devops</span>:~# docker ps</p>
-                        <p class="terminal-blue">CONTAINER ID &nbsp; STATUS</p>
-                        <p>application &nbsp;&nbsp;&nbsp; Up</p>
+                        <p><span class="terminal-green">user@ubuntu</span>:~# curl localhost:5000/health</p>
+                        <p class="terminal-green">{"status":"healthy"}</p>
                         <br>
-                        <p><span class="terminal-green">root@devops</span>:~# pytest</p>
-                        <p class="terminal-green">Tests completed successfully</p>
+                        <p><span class="terminal-green">user@ubuntu</span>:~# pytest</p>
+                        <p class="terminal-green">Automated test execution</p>
                         <br>
-                        <p><span class="terminal-green">root@devops</span>:~# <span class="cursor">_</span></p>
+                        <p><span class="terminal-green">user@ubuntu</span>:~# <span class="cursor">_</span></p>
                     </div>
 
                 </div>
@@ -129,16 +129,15 @@
 
         </section>
 
-
         <!-- PROJECT OVERVIEW -->
         <section class="section" id="overview">
 
             <div class="section-heading">
                 <span class="eyebrow">01 / PROJECT OVERVIEW</span>
-                <h2>Building a Reliable System Service</h2>
+                <h2>Delivering a Complete DevOps Lifecycle</h2>
                 <p>
-                    Understanding the project objectives, engineering
-                    approach and operational capabilities.
+                    Designing, deploying and operating a containerized
+                    department information service.
                 </p>
             </div>
 
@@ -146,74 +145,189 @@
 
                 <article class="overview-card">
                     <span class="card-number">01</span>
-                    <h3>Application Development</h3>
+                    <h3>Linux Administration</h3>
                     <p>
-                        Developing a Python-based department information
-                        service using Flask and structured application logic.
+                        Ubuntu Linux environment, user and permission
+                        management, system administration and
+                        infrastructure monitoring.
                     </p>
                 </article>
 
                 <article class="overview-card">
                     <span class="card-number">02</span>
-                    <h3>Containerization</h3>
+                    <h3>Application Development</h3>
                     <p>
-                        Packaging the application with Docker and
-                        managing its services through Docker Compose.
+                        A Python Flask service providing department
+                        information, runtime metadata and health
+                        monitoring endpoints.
                     </p>
                 </article>
 
                 <article class="overview-card">
                     <span class="card-number">03</span>
-                    <h3>CI/CD Automation</h3>
+                    <h3>Docker Deployment</h3>
                     <p>
-                        Using GitHub Actions to automate software
-                        quality checks and testing workflows.
+                        Application containerization using Docker,
+                        Gunicorn and Docker Compose on Ubuntu Linux.
                     </p>
                 </article>
 
                 <article class="overview-card">
                     <span class="card-number">04</span>
+                    <h3>CI/CD Automation</h3>
+                    <p>
+                        GitHub Actions automates testing, code-quality
+                        checks, Docker image builds and artifact storage.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-number">05</span>
                     <h3>Monitoring & Recovery</h3>
                     <p>
-                        Implementing health checks, operational
-                        monitoring and rollback procedures.
+                        Shell scripts monitor application health,
+                        container resources and host disk usage,
+                        with recovery and rollback procedures.
                     </p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-number">06</span>
+                    <h3>Team Collaboration</h3>
+                    <p>
+                        Feature branches, pull requests, code integration
+                        and documented contributions through GitHub.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="section-heading">
+                <span class="eyebrow">PROJECT RESULTS</span>
+                <h2>Delivery at a Glance</h2>
+            </div>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <span class="card-number">22</span>
+                    <h3>Successful CI Runs</h3>
+                    <p>Recorded successful GitHub Actions workflow executions.</p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-number">09</span>
+                    <h3>Merged Pull Requests</h3>
+                    <p>Team collaboration through nine merged pull requests.</p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-number">02</span>
+                    <h3>Versioned Releases</h3>
+                    <p>Two retained application image versions for traceability and rollback.</p>
                 </article>
 
             </div>
 
         </section>
 
-
-        <!-- ARCHITECTURE -->
+        <!-- SYSTEM ARCHITECTURE -->
         <section class="section alternate" id="architecture">
 
             <div class="section-heading">
                 <span class="eyebrow">02 / SYSTEM ARCHITECTURE</span>
-                <h2>Application Architecture</h2>
+                <h2>Application Delivery Architecture</h2>
                 <p>
-                    An overview of the components involved in the
-                    application lifecycle.
+                    The actual project workflow from source-code
+                    collaboration to deployment and operational recovery.
                 </p>
             </div>
 
             <div class="architecture-placeholder">
-                <div class="architecture-node">USER / CLIENT</div>
+
+                <div class="architecture-node">
+                    DEVELOPERS
+                    <p>Feature branches / Git / Pull Requests</p>
+                </div>
+
                 <div class="architecture-arrow">↓</div>
-                <div class="architecture-node">FLASK APPLICATION</div>
+
+                <div class="architecture-node">
+                    GITHUB ACTIONS
+                    <p>Automated CI pipeline</p>
+                </div>
+
                 <div class="architecture-arrow">↓</div>
-                <div class="architecture-node">GUNICORN / DOCKER</div>
+
+                <div class="architecture-node">
+                    QUALITY GATES
+                    <p>Pytest / Flake8</p>
+                </div>
+
                 <div class="architecture-arrow">↓</div>
-                <div class="architecture-node">SYSTEM MONITORING</div>
+
+                <div class="architecture-node">
+                    DOCKER IMAGE BUILD
+                    <p>Versioned image / CI artifact</p>
+                </div>
+
+                <div class="architecture-arrow">↓</div>
+
+                <div class="architecture-node">
+                    UBUNTU LINUX SERVER
+                    <p>Docker Compose / Port 5000</p>
+                </div>
+
+                <div class="architecture-arrow">↓</div>
+
+                <div class="architecture-node">
+                    GUNICORN + FLASK
+                    <p>Department Information Service</p>
+                </div>
+
+                <div class="architecture-arrow">↓</div>
+
+                <div class="architecture-node">
+                    OPERATIONAL VERIFICATION
+                    <p>/health /info / monitor.sh</p>
+                </div>
 
                 <p class="placeholder-note">
-                    Architecture overview — to be aligned with
-                    the verified deployment configuration.
+                    Recovery and rollback are handled through
+                    scripts/rollback.sh using a retained previous image.
                 </p>
+
+            </div>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <h3>Application Layer</h3>
+                    <p>
+                        Flask application served by Gunicorn,
+                        exposing HTTP endpoints on port 5000.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Container Layer</h3>
+                    <p>
+                        Docker image and Docker Compose deployment
+                        running on the Ubuntu Linux host.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Operations Layer</h3>
+                    <p>
+                        Health verification, monitoring,
+                        incident recovery and image rollback.
+                    </p>
+                </article>
+
             </div>
 
         </section>
-
 
         <!-- TECHNOLOGY STACK -->
         <section class="section" id="technology">
@@ -222,20 +336,20 @@
                 <span class="eyebrow">03 / TECHNOLOGY STACK</span>
                 <h2>Tools & Technologies</h2>
                 <p>
-                    Technologies used throughout the engineering
-                    and operational lifecycle.
+                    Technologies used throughout application development,
+                    deployment and system operations.
                 </p>
             </div>
 
             <div class="technology-grid">
 
                 <div class="technology-card">
-                    <h3>Linux</h3>
+                    <h3>Ubuntu Linux</h3>
                     <p>System Administration</p>
                 </div>
 
                 <div class="technology-card">
-                    <h3>Python</h3>
+                    <h3>Python 3.14</h3>
                     <p>Application Development</p>
                 </div>
 
@@ -246,7 +360,7 @@
 
                 <div class="technology-card">
                     <h3>Gunicorn</h3>
-                    <p>Application Server</p>
+                    <p>WSGI Application Server</p>
                 </div>
 
                 <div class="technology-card">
@@ -255,13 +369,18 @@
                 </div>
 
                 <div class="technology-card">
-                    <h3>Compose</h3>
-                    <p>Container Management</p>
+                    <h3>Docker Compose</h3>
+                    <p>Service Deployment</p>
+                </div>
+
+                <div class="technology-card">
+                    <h3>Git & GitHub</h3>
+                    <p>Version Control</p>
                 </div>
 
                 <div class="technology-card">
                     <h3>GitHub Actions</h3>
-                    <p>CI/CD Automation</p>
+                    <p>CI Automation</p>
                 </div>
 
                 <div class="technology-card">
@@ -274,20 +393,24 @@
                     <p>Code Quality</p>
                 </div>
 
+                <div class="technology-card">
+                    <h3>Bash</h3>
+                    <p>Monitoring & Recovery Scripts</p>
+                </div>
+
             </div>
 
         </section>
 
-
-        <!-- CI/CD -->
+        <!-- CI/CD PIPELINE -->
         <section class="section alternate" id="pipeline">
 
             <div class="section-heading">
                 <span class="eyebrow">04 / CONTINUOUS INTEGRATION</span>
-                <h2>CI/CD Engineering Workflow</h2>
+                <h2>GitHub Actions CI Pipeline</h2>
                 <p>
-                    A visual introduction to the automated
-                    development and quality assurance process.
+                    The DevOps CI Pipeline validates code changes
+                    and builds a Docker image artifact.
                 </p>
             </div>
 
@@ -295,80 +418,281 @@
 
                 <div class="pipeline-step">
                     <span>01</span>
-                    <h3>Git Push</h3>
-                    <p>Source code changes</p>
+                    <h3>Git Workflow</h3>
+                    <p>Pull request to main or push to main</p>
                 </div>
 
                 <div class="pipeline-step">
                     <span>02</span>
-                    <h3>GitHub Actions</h3>
-                    <p>Workflow execution</p>
+                    <h3>Dependencies</h3>
+                    <p>Install project requirements</p>
                 </div>
 
                 <div class="pipeline-step">
                     <span>03</span>
-                    <h3>Flake8</h3>
-                    <p>Code quality checks</p>
+                    <h3>Pytest</h3>
+                    <p>Automated application tests</p>
                 </div>
 
                 <div class="pipeline-step">
                     <span>04</span>
-                    <h3>Pytest</h3>
-                    <p>Automated testing</p>
+                    <h3>Flake8</h3>
+                    <p>Static code-quality checks</p>
                 </div>
 
                 <div class="pipeline-step">
                     <span>05</span>
-                    <h3>Docker</h3>
-                    <p>Container image build</p>
+                    <h3>Docker Build</h3>
+                    <p>Build the application image</p>
+                </div>
+
+                <div class="pipeline-step">
+                    <span>06</span>
+                    <h3>Artifact Upload</h3>
+                    <p>Store compressed Docker image artifact</p>
                 </div>
 
             </div>
 
             <p class="placeholder-note">
-                Workflow presentation — final stages will be verified
-                against the actual GitHub Actions configuration.
+                Workflow: .github/workflows/ci.yml |
+                Name: DevOps CI Pipeline.
+                The documented workflow builds and archives the image;
+                deployment is performed separately on the Ubuntu host.
             </p>
 
         </section>
 
-
-        <!-- EVIDENCE -->
-        <section class="section" id="evidence">
+        <!-- APPLICATION ENDPOINTS -->
+        <section class="section" id="application">
 
             <div class="section-heading">
-                <span class="eyebrow">05 / PROJECT RESOURCES</span>
+                <span class="eyebrow">05 / APPLICATION SERVICES</span>
+                <h2>Department Information Service</h2>
+                <p>
+                    A lightweight Flask application providing
+                    service information and operational endpoints.
+                </p>
+            </div>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <span class="card-number">01</span>
+                    <h3>Department Information</h3>
+                    <p>
+                        Displays support contact details,
+                        service working hours and application version.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-number">02</span>
+                    <h3>Health Endpoint</h3>
+                    <p>
+                        GET /health returns application health
+                        and version information in JSON format.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-number">03</span>
+                    <h3>Information Endpoint</h3>
+                    <p>
+                        GET /info provides application name,
+                        environment, status, uptime and version metadata.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- OPERATIONS -->
+        <section class="section alternate" id="operations">
+
+            <div class="section-heading">
+                <span class="eyebrow">06 / OPERATIONS & RECOVERY</span>
+                <h2>Monitoring, Releases & Rollback</h2>
+                <p>
+                    Operational procedures for checking service health,
+                    diagnosing failures and restoring previous releases.
+                </p>
+            </div>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <span class="card-number">01</span>
+                    <h3>Monitoring</h3>
+                    <p>
+                        scripts/monitor.sh checks application health,
+                        information endpoint, container status,
+                        Docker CPU and memory usage, and host disk space.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-number">02</span>
+                    <h3>Controlled Recovery</h3>
+                    <p>
+                        A documented incident procedure covers
+                        baseline checks, controlled failure,
+                        diagnosis and post-recovery verification.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-number">03</span>
+                    <h3>Rollback</h3>
+                    <p>
+                        scripts/rollback.sh restores a target Docker
+                        image and polls the health endpoint to
+                        verify application recovery.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="section-heading">
+                <span class="eyebrow">RELEASE MANAGEMENT</span>
+                <h2>Version Traceability</h2>
+            </div>
+
+            <div class="pipeline">
+
+                <div class="pipeline-step">
+                    <span>01</span>
+                    <h3>v1.0.0</h3>
+                    <p>devops-service:ffc8ce2</p>
+                </div>
+
+                <div class="pipeline-step">
+                    <span>02</span>
+                    <h3>v1.1.0</h3>
+                    <p>devops-service:8ed5534</p>
+                </div>
+
+                <div class="pipeline-step">
+                    <span>03</span>
+                    <h3>Rollback</h3>
+                    <p>Restore previous image v1.0.0</p>
+                </div>
+
+            </div>
+
+            <p class="placeholder-note">
+                The project report records these abbreviated image tags.
+                Full image IDs and complete release traceability
+                remain recommended evidence improvements.
+            </p>
+
+        </section>
+
+        <!-- SECURITY -->
+        <section class="section" id="security">
+
+            <div class="section-heading">
+                <span class="eyebrow">07 / SECURITY & QUALITY</span>
+                <h2>Security and Operational Practices</h2>
+                <p>
+                    Applying practical security and quality controls
+                    throughout the service lifecycle.
+                </p>
+            </div>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <h3>Non-Root Container</h3>
+                    <p>
+                        The Docker image creates a dedicated appuser
+                        account and runs Gunicorn without root privileges.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Automated Quality Checks</h3>
+                    <p>
+                        Pytest and Flake8 run as part of the
+                        automated CI workflow.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Version Control</h3>
+                    <p>
+                        Feature branches and pull requests support
+                        controlled collaboration and code integration.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Risk Documentation</h3>
+                    <p>
+                        Project risks, change records and incident
+                        procedures are maintained in the records directory.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- EVIDENCE -->
+        <section class="section alternate" id="evidence">
+
+            <div class="section-heading">
+                <span class="eyebrow">08 / PROJECT RESOURCES</span>
                 <h2>Documentation & Evidence</h2>
                 <p>
-                    Explore the source code, documentation,
-                    scripts and verification records.
+                    Explore the implementation, operational procedures,
+                    testing resources and project records.
                 </p>
             </div>
 
             <div class="resource-grid">
 
+                <a href="https://github.com/keitakeitala75-arch/devops-system-service"
+                   target="_blank" rel="noopener noreferrer"
+                   class="resource-card">
+                    <h3>Source Repository ↗</h3>
+                    <p>Application source code and project configuration.</p>
+                </a>
+
                 <a href="https://github.com/keitakeitala75-arch/devops-system-service/tree/main/docs"
-                   target="_blank" class="resource-card">
+                   target="_blank" rel="noopener noreferrer"
+                   class="resource-card">
                     <h3>Technical Documentation ↗</h3>
-                    <p>Project documentation and technical explanations.</p>
+                    <p>CI/CD guide, deployment checklist, evidence index and testing guide.</p>
                 </a>
 
                 <a href="https://github.com/keitakeitala75-arch/devops-system-service/tree/main/scripts"
-                   target="_blank" class="resource-card">
+                   target="_blank" rel="noopener noreferrer"
+                   class="resource-card">
                     <h3>Operational Scripts ↗</h3>
-                    <p>Monitoring and recovery automation.</p>
+                    <p>Monitoring and automated rollback procedures.</p>
                 </a>
 
                 <a href="https://github.com/keitakeitala75-arch/devops-system-service/tree/main/tests"
-                   target="_blank" class="resource-card">
+                   target="_blank" rel="noopener noreferrer"
+                   class="resource-card">
                     <h3>Testing & Verification ↗</h3>
-                    <p>Automated testing resources.</p>
+                    <p>Pytest test suite and application verification.</p>
                 </a>
 
                 <a href="https://github.com/keitakeitala75-arch/devops-system-service/tree/main/records"
-                   target="_blank" class="resource-card">
+                   target="_blank" rel="noopener noreferrer"
+                   class="resource-card">
                     <h3>Project Records ↗</h3>
-                    <p>Project records and supporting evidence.</p>
+                    <p>Change records, incident report, risk register and team contributions.</p>
+                </a>
+
+                <a href="https://github.com/keitakeitala75-arch/devops-system-service/tree/main/.github/workflows"
+                   target="_blank" rel="noopener noreferrer"
+                   class="resource-card">
+                    <h3>CI/CD Configuration ↗</h3>
+                    <p>GitHub Actions workflow definition.</p>
                 </a>
 
             </div>
@@ -377,7 +701,6 @@
 
     </main>
 
-
     <!-- FOOTER -->
     <footer class="footer">
 
@@ -385,16 +708,16 @@
 
         <p>
             Department Information Service |
-            DevOps Engineering Portfolio
+            System Administration & DevOps Project
         </p>
 
         <a href="https://github.com/keitakeitala75-arch/devops-system-service"
-           target="_blank">
+           target="_blank" rel="noopener noreferrer">
             GitHub Repository ↗
         </a>
 
         <p class="copyright">
-            © 2026 DevOps System Service. Engineering Portfolio.
+            © 2026 Department Information Service. DevOps Engineering Portfolio.
         </p>
 
     </footer>
