@@ -33,7 +33,7 @@ The project demonstrates Linux system administration, Docker containerization, a
 ## 4. Project Structure
 
 ```text
-devops-project/
+devops-system-service/
 ├── app/
 │   ├── __init__.py
 │   └── app.py
@@ -56,11 +56,13 @@ devops-project/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml
+├── assets/
 ├── Dockerfile
 ├── compose.yaml
 ├── requirements.txt
 ├── .gitignore
-└── README.md
+├── README.md
+└── index.html
 ```
 
 ## 5. Application Endpoints
@@ -247,8 +249,11 @@ The pipeline performs the following operations:
 The pipeline runs for pull requests targeting `main` and pushes to `main`.
 
 For in-depth architectural details, quality gate enforcement, and artifact traceability mapping, refer to:
+
 - [CI/CD Pipeline Architecture & Operational Guide](docs/ci-cd-pipeline.md)
 - [Consolidated Evidence Index](docs/evidence-index.md)
+
+**Deployment note:** The GitHub Actions workflow builds and uploads the Docker artifact. Deployment to the Ubuntu Linux environment is performed separately.
 
 ## 10. Release Versions
 
@@ -265,7 +270,9 @@ Docker image identifiers and CI artifact information should be recorded in the p
 
 ## 11. Monitoring
 
-The project provides an automated monitoring script that checks the `/health` and `/info` endpoints, container runtime status, real-time Docker CPU/memory utilization, and host disk space:
+The project provides an automated monitoring script that checks the `/health` and `/info` endpoints, container runtime status, real-time Docker CPU/memory utilization, and host disk space.
+
+Run the monitoring script:
 
 ```bash
 chmod +x scripts/monitor.sh
@@ -310,7 +317,7 @@ The project retains the previous v1.0.0 Docker image for rollback.
 
 ### Automated Rollback
 
-An automated rollback script is provided to stop the running container, launch the target rollback image, and poll the health check endpoint until recovery is verified:
+An automated rollback script is provided to stop the running container, launch the target rollback image, and poll the health check endpoint until recovery is verified.
 
 ```bash
 chmod +x scripts/rollback.sh
@@ -350,7 +357,112 @@ curl -i http://localhost:5000/health
 
 The expected version is `1.0.0`.
 
-## 13. Project Objectives
+## 13. Linux System Administration
+
+The project uses Ubuntu Linux as the application deployment and administration environment.
+
+Linux administration activities support the operation, security, and maintenance of the application infrastructure.
+
+### 13.1 User and Group Management
+
+Linux user and group administration helps control access to project resources.
+
+Useful commands:
+
+```bash
+# Display the current user
+whoami
+
+# Display user and group information
+id
+
+# List local user accounts
+cat /etc/passwd
+
+# Display group information
+cat /etc/group
+```
+
+### 13.2 File and Directory Permissions
+
+Linux file permissions help control access to project files and shared directories.
+
+Useful commands:
+
+```bash
+# Display file and directory permissions
+ls -lah
+
+# Change file permissions
+chmod 750 filename
+
+# Change file ownership
+sudo chown user:group filename
+
+# Display directory permissions
+ls -ld directory_name
+```
+
+### 13.3 System Resource Verification
+
+The following commands help administrators inspect system resources and network configuration.
+
+```bash
+# Operating system information
+cat /etc/os-release
+
+# Kernel information
+uname -a
+
+# CPU information
+lscpu
+
+# Memory usage
+free -h
+
+# Disk space
+df -h
+
+# Network interfaces
+ip addr
+
+# Network routing table
+ip route
+```
+
+### 13.4 Service and Network Administration
+
+Useful commands for inspecting running services, listening ports, and firewall status:
+
+```bash
+# Running system services
+systemctl --type=service --state=running
+
+# Listening network ports
+sudo ss -tulpn
+
+# Firewall status
+sudo ufw status verbose
+```
+
+### 13.5 Docker Resource Administration
+
+Docker resource usage can be inspected using:
+
+```bash
+# Docker disk usage
+sudo docker system df
+
+# Running containers
+sudo docker ps
+
+# Container resource usage
+sudo docker stats --no-stream
+```
+
+**Note:** This section documents Linux administration and verification procedures. The inclusion of a command does not establish that it was executed during the project. Actual execution results should be maintained in project records and supporting evidence.
+
+## 14. Project Objectives
 
 The project demonstrates practical experience in:
 
@@ -364,7 +476,7 @@ The project demonstrates practical experience in:
 - Application deployment and monitoring.
 - Service recovery and rollback.
 
-## 14. Important Notes
+## 15. Important Notes
 
 - Use synthetic application information only.
 - Do not commit passwords, access tokens, or other secrets.
@@ -376,4 +488,7 @@ The project demonstrates practical experience in:
 ---
 
 **Project:** Department Information Service
+
 **Repository:** https://github.com/keitakeitala75-arch/devops-system-service
+
+**GitHub Pages:** https://keitakeitala75-arch.github.io/devops-system-service/
