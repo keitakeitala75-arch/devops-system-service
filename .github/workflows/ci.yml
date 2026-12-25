@@ -28,7 +28,7 @@ jobs:
         run: python -m pytest -v
 
       - name: Run application tests with coverage
-        run: python -m pytest -v --cov=app --cov-report=term-missing
+        run: python -m pytest -v --cov=app --cov-report=term-missing --cov-report=xml
       - name: Build Docker image
         run: |
           docker build -t devops-service:${GITHUB_SHA::7} .
